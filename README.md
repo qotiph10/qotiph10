@@ -1,6 +1,6 @@
 # Hi there, I'm Qotiph Albyayadh 👋
 
-I am a **Software Engineer** based in **Amman, Jordan**, with a strong background in algorithmic problem-solving and full-stack development. I specialize in building robust applications using **.NET** and **React**.
+I am a **Software Engineer** based in **Amman, Jordan**, with a strong background in algorithmic problem-solving and full-stack development. I specialize in building robust applications using **Spring boot** and **React**.
 
 - 🏆 **Competitive Programmer:** Top 10% nationally in the **ICPC Jordanian Collegiate Programming Contest** and active participant in IEEEXtreme.
 - 💻 **Community Leader:** Founder of a tech community with **500+ members**, mentoring developers in Data Structures & Algorithms.
@@ -38,17 +38,6 @@ I am a **Software Engineer** based in **Amman, Jordan**, with a strong backgroun
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
 </p>
-
----
-
-### 📊 GitHub Stats
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=gotiph10&show_icons=true&theme=radical&count_private=true" alt="Qotiph's Stats" />
-  <br>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gotiph10&layout=compact&theme=radical" alt="Top Languages" />
-</p>
-
 ---
 
 ### 📫 Connect with Me
